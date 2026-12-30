@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#343326"/><stop offset="1" stop-color="#171a13"/></linearGradient><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f0dfb7"/><stop offset="1" stop-color="#b99a65"/></linearGradient><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#a97937"/><stop offset="1" stop-color="#4b2c16"/></linearGradient></defs>
+<rect width="260" height="170" rx="15" fill="url(#bg)"/>
+<ellipse cx="130" cy="145" rx="95" ry="13" fill="#050705" opacity=".55"/>
+<!-- rehal -->
+<path d="M92 88 130 145 168 88 157 83 130 125 103 83z" fill="url(#wood)" stroke="#d2a65d" stroke-width="2"/>
+<path d="M78 77 126 92 130 117 85 103z" fill="#68451f" stroke="#c69a54" stroke-width="2"/><path d="m182 77-48 15-4 25 45-14z" fill="#68451f" stroke="#c69a54" stroke-width="2"/>
+<!-- pages -->
+<path d="M52 43q31-12 78 10v62q-42-20-78-8z" fill="url(#paper)" stroke="#f4dca8" stroke-width="2"/>
+<path d="M208 43q-31-12-78 10v62q42-20 78-8z" fill="url(#paper)" stroke="#f4dca8" stroke-width="2"/>
+<path d="M130 53v62" stroke="#8f7144" stroke-width="1.4"/>
+<g stroke="#96794c" stroke-width="1.2" opacity=".7"><path d="M66 55q27-8 52 5M66 65q27-8 52 5M66 75q27-8 52 5M66 85q27-8 52 5M66 95q27-8 52 5M194 55q-27-8-52 5m52 5q-27-8-52 5m52 5q-27-8-52 5m52 5q-27-8-52 5m52 5q-27-8-52 5"/></g>
+<path d="M74 49q25-9 53 4M186 49q-25-9-53 4" stroke="#d5ad66" stroke-width="2" fill="none"/>
+<path d="M130 14 139 26 130 38 121 26z" fill="none" stroke="#e1bd72" stroke-width="2"/><circle cx="130" cy="26" r="3" fill="#e1bd72"/>
+</svg>

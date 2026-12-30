@@ -1,0 +1,24 @@
+{
+  "name": "yaqeen-islamic-app",
+  "version": "0.6.0",
+  "private": true,
+  "description": "يقين — تطبيق القرآن والأذكار والعبادات والتدبر",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "cap:add:android": "cap add android",
+    "cap:sync": "npm run build && cap sync android",
+    "android:open": "cap open android",
+    "android:run": "cap run android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.2.5",
+    "@capacitor/geolocation": "^8.2.5",
+    "@capacitor/android": "^8.2.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.2.5",
+    "vite": "^6.0.0"
+  }
+}

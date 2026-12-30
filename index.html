@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090a0b">
+  <meta name="description" content="يقين — القرآن والأذكار والعبادات والأذان والتدبر في مكان واحد">
+  <title>يقين</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/mosque-night.svg" as="image" type="image/svg+xml">
+  <link rel="preload" href="/assets/geometric-pattern.svg" as="image" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22z"/><path d="M4 5.5v14A2.5 2.5 0 0 1 6.5 17H20M8 7h8M8 10h7"/></symbol>
+    <symbol id="i-beads" viewBox="0 0 24 24"><path d="M12 3a8 8 0 1 0 8 8"/><path d="m17.5 3.5 2.5-1.5 1 3-2.5 1.5zM12 1v2M5.7 3.7l1.4 1.4M2 10h2M3 16l2-1M8 21l1-2M14 22v-2"/><circle cx="19" cy="11" r="1"/></symbol>
+    <symbol id="i-mosque" viewBox="0 0 24 24"><path d="M3 21h18M5 21v-8h14v8M8 13V9l4-3 4 3v4M12 3v3M11 3a1 1 0 1 1 2 0M9 21v-4h6v4M3 13h18M4 13V9l2-2 2 2v4M16 9l2-2 2 2v4"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.3"/><path d="m16.2 16.2 4.3 4.3"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.2 1-1.5 2.6-1.5-.6a8 8 0 0 1-1.8 1l-.3 1.6h-3l-.3-1.6a8 8 0 0 1-1.8-1l-1.5.6-1.5-2.6 1.2-1a8 8 0 0 1 0-2l-1.2-1 1.5-2.6 1.5.6a8 8 0 0 1 1.8-1l.3-1.6h3l.3 1.6a8 8 0 0 1 1.8 1l1.5-.6 1.5 2.6-1.2 1a8 8 0 0 1 0 2Z" transform="translate(-1 -1)"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18V6m0 9h18v5M3 10h6a3 3 0 0 1 3 3v2m-9 0h18V9a2 2 0 0 0-2-2h-7"/></symbol>
+    <symbol id="i-prayer" viewBox="0 0 24 24"><path d="M3 21h18M5 21v-8h14v8M8 13V9l4-3 4 3v4M12 3v3M11 3a1 1 0 1 1 2 0M9 21v-4h6v4"/><path d="M2 11h2m16 0h2"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.7 8.3-2.2 5.2-5.2 2.2 2.2-5.2z"/></symbol>
+    <symbol id="i-location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2m-8 3h2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 6 10 6-10 6z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9A7 7 0 0 1 18 6l2 1M4 17l2 1a7 7 0 0 0 12.5-3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 1.7 6.3L20 10l-6.3 1.7L12 18l-1.7-6.3L4 10l6.3-1.7zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+    <symbol id="i-light" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4M8.5 15.5a7 7 0 1 1 7 0c-.8.6-1.2 1.2-1.3 2H9.8c-.1-.8-.5-1.4-1.3-2Z"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <button class="icon-button" id="settingsShortcut" aria-label="الإعدادات"><svg><use href="#i-settings"/></svg></button>
+      <div class="topbar-title" id="topbarTitle">يقين</div>
+      <button class="icon-button" id="searchShortcut" aria-label="بحث"><svg><use href="#i-search"/></svg></button>
+    </header>
+
+    <main id="mainContent" class="main-content" tabindex="-1">
+      <!-- HOME -->
+      <section class="screen active" id="screen-home" data-screen="home">
+        <section class="prayer-dashboard" aria-label="لوحة الصلاة اليومية">
+          <div class="section-heading prayer-dashboard-heading">
+            <div><span class="eyebrow">صلاتك أولويتك</span><h2>مواقيت الصلاة</h2></div>
+            <span class="heading-icon"><svg><use href="#i-clock"/></svg></span>
+          </div>
+          <div class="location-line">
+            <span class="location-copy"><svg><use href="#i-location"/></svg><span id="homeLocationName">حدّد موقعك لحساب المواقيت</span></span>
+            <button class="location-button" id="homeLocationButton" type="button">تحديد الموقع</button>
+          </div>
+          <article class="home-next-prayer">
+            <div class="home-next-copy">
+              <small>الصلاة القادمة</small>
+              <strong id="homeNextPrayerName">—</strong>
+              <span id="homeCountdown">فعّل الموقع لعرض العدّ التنازلي</span>
+            </div>
+            <div class="home-next-time" id="homeNextPrayerTime">—:—</div>
+            <div class="home-next-glow" aria-hidden="true"></div>
+          </article>
+          <div class="prayer-times home-prayer-times" aria-label="مواقيت الصلوات الخمس">
+            <div class="prayer-time" data-prayer="fajr"><strong>الفجر</strong><b>—:—</b></div>
+            <div class="prayer-time" data-prayer="dhuhr"><strong>الظهر</strong><b>—:—</b></div>
+            <div class="prayer-time" data-prayer="asr"><strong>العصر</strong><b>—:—</b></div>
+            <div class="prayer-time" data-prayer="maghrib"><strong>المغرب</strong><b>—:—</b></div>
+            <div class="prayer-time" data-prayer="isha"><strong>العشاء</strong><b>—:—</b></div>
+          </div>
+          <p class="prayer-status" id="homePrayerStatus">المواقيت تُحسب محليًا بطريقة الحساب المصرية بعد تحديد موقعك.</p>
+          <div class="home-adhan-row">
+            <span class="home-adhan-mark"><svg><use href="#i-mosque"/></svg></span>
+            <span><small>صوت الأذان المفضل</small><strong id="homeAdhanVoiceLabel">لم يتم اختيار مؤذن</strong></span>
+            <button id="homeAdhanSelectButton" data-go="muezzins" type="button">اختيار</button>
+          </div>
+          <div class="daily-tools-grid">
+            <button class="daily-tool" id="homeQiblaButton" type="button">
+              <span class="daily-tool-icon"><svg><use href="#i-compass"/></svg></span>
+              <span><strong>اتجاه القبلة</strong><small id="homeQiblaValue">يحتاج إلى تحديد الموقع</small></span>
+              <svg class="daily-tool-arrow"><use href="#i-arrow"/></svg>
+            </button>
+            <button class="daily-tool" data-action="calendar-info" type="button">
+              <span class="daily-tool-icon"><svg><use href="#i-calendar"/></svg></span>
+              <span><strong>التاريخ الهجري</strong><small id="homeHijriDate">جارٍ تحديد التاريخ</small></span>
+              <svg class="daily-tool-arrow"><use href="#i-arrow"/></svg>
+            </button>
+            <button class="daily-tool" data-tab="adhkar" type="button">
+              <span class="daily-tool-icon"><svg><use href="#i-beads"/></svg></span>
+              <span><strong>أذكار اليوم</strong><small>ابدأ وردك اليومي</small></span>
+              <svg class="daily-tool-arrow"><use href="#i-arrow"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <article class="hero-card home-welcome-card">
+          <img class="hero-image" src="/assets/mosque-night.svg" alt="مسجد تحت ضوء الهلال">
+          <div class="hero-shade"></div>
+          <div class="hero-greeting"><span class="hero-kicker">رِفْقَةٌ فِي طَرِيقِ الطَّاعَة</span><h1>السلام عليكم</h1><p>تقبّل الله منا ومنكم صالح الأعمال</p></div>
+          <span class="hero-deco">۞</span>
+        </article>
+
+        <section class="section-block">
+          <div class="section-heading"><div><span class="eyebrow">زاد يومك</span><h2>آية اليوم</h2></div><span class="heading-icon"><svg><use href="#i-book"/></svg></span></div>
+          <article class="feature-card verse-card">
+            <img src="/assets/open-quran.svg" alt="مصحف مفتوح على حامل" class="feature-art">
+            <div class="feature-content"><span class="gold-chip">آية اليوم <svg><use href="#i-light"/></svg></span><p class="verse-text">﴿إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾</p><small class="verse-ref">سورة الشرح · ٦</small></div>
+          </article>
+        </section>
+
+        <section class="section-block">
+          <div class="section-heading"><div><span class="eyebrow">رسالة قصيرة لقلبك</span><h2>وقفة تدبّر</h2></div><span class="heading-icon"><svg><use href="#i-light"/></svg></span></div>
+          <button class="reflection-strip" data-action="reflection-info">
+            <span class="reflection-emblem"><svg><use href="#i-spark"/></svg></span>
+            <span class="reflection-copy"><strong>الصبر مفتاح الفرج</strong><small>وباب الطمأنينة في كل حال.</small></span>
+            <span class="round-arrow"><svg><use href="#i-arrow"/></svg></span>
+          </button>
+        </section>
+
+        <section class="section-block continue-section">
+          <div class="section-heading"><div><span class="eyebrow">وردك من القرآن</span><h2>متابعة القراءة</h2></div><button class="subtle-link" data-go="quran">المصحف <svg><use href="#i-arrow"/></svg></button></div>
+          <button class="continue-reading" data-action="reader-unavailable">
+            <img src="/assets/quran-cover.svg" alt="مصحف مزخرف" class="continue-art">
+            <span class="continue-copy"><strong>ابدأ رحلتك مع القرآن</strong><small>اختر السورة التي تريد قراءتها</small><em>المصحف الشريف</em></span>
+            <span class="play-button"><svg><use href="#i-play"/></svg></span>
+          </button>
+        </section>
+      </section>
+
+      <!-- QURAN -->
+      <section class="screen" id="screen-quran" data-screen="quran">
+        <div class="search-field"><svg><use href="#i-search"/></svg><input id="surahSearch" type="search" placeholder="ابحث عن سورة..." autocomplete="off"><button id="clearSearch" aria-label="مسح البحث">×</button></div>
+        <div class="quran-tools-row">
+          <button class="reciter-pick-button" id="chooseReciterButton" type="button"><span class="reciter-pick-icon"><svg><use href="#i-play"/></svg></span><span><small>القارئ الحالي</small><strong id="selectedReciterName">اختر قارئًا للتلاوة</strong></span><b>تغيير</b></button>
+          <button class="quran-tool-small" id="openReciterPicker" type="button" aria-label="قائمة القراء"><svg><use href="#i-search"/></svg></button>
+        </div>
+        <div class="reciter-picker" id="reciterPicker" hidden>
+          <div class="search-field reciter-search-field"><svg><use href="#i-search"/></svg><input id="reciterSearch" type="search" placeholder="ابحث باسم القارئ..." autocomplete="off"></div>
+          <div class="reciter-list" id="reciterList"><p class="inline-status">اضغط لاختيار قارئ وتحميل القائمة.</p></div>
+        </div>
+        <button class="continue-reading quran-resume" data-action="reader-unavailable">
+          <img src="/assets/quran-cover.svg" alt="مصحف مزخرف" class="continue-art">
+          <span class="continue-copy"><em>متابعة القراءة</em><strong>سورة الرحمن</strong><small>آخر موضع: اختر موضع القراءة</small></span>
+          <span class="play-button"><svg><use href="#i-play"/></svg></span>
+        </button>
+        <div class="section-heading list-heading"><div><span class="eyebrow">المصحف الشريف</span><h2>سور القرآن الكريم</h2></div><span class="surah-total" id="surahCount">١١٤ سورة</span></div>
+        <div class="surah-list" id="surahList" aria-live="polite"></div>
+        <p class="footnote">النص القرآني بالرسم العثماني يُحمّل عند فتح السورة، ويُحفظ محليًا لقراءتها لاحقًا. مصدر النص موضح داخل شاشة القراءة.</p>
+      </section>
+
+      <!-- QURAN READER -->
+      <section class="screen reader-screen" id="screen-reader" data-screen="reader">
+        <button class="reader-back" data-go="quran" type="button"><svg><use href="#i-arrow"/></svg> العودة إلى السور</button>
+        <header class="reader-heading">
+          <span class="eyebrow">المصحف الشريف · رواية حفص</span>
+          <h1 id="readerSurahTitle">سورة الفاتحة</h1>
+          <p id="readerSurahMeta">مكية · ٧ آيات</p>
+        </header>
+        <div class="reader-basmala" id="readerBasmala">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+        <div class="reader-status" id="readerStatus" role="status">جارٍ تحميل نص السورة…</div>
+        <article class="reader-verses" id="readerVerses" lang="ar" dir="rtl" aria-live="polite"></article>
+        <div class="quran-attribution">النص بالرسم العثماني · <a href="https://alquran.cloud/api" target="_blank" rel="noopener">مصدر بيانات المصحف</a> · لا يجوز تغيير نص القرآن.</div>
+        <section class="audio-player-card" aria-label="مشغل تلاوة القرآن">
+          <div class="audio-player-top">
+            <div><span class="eyebrow">استمع إلى التلاوة</span><strong id="readerAudioTitle">اختر قارئًا</strong><small id="readerAudioSubtitle">ثم جهّز تلاوة السورة</small></div>
+            <span class="audio-player-mark"><svg><use href="#i-play"/></svg></span>
+          </div>
+          <div class="audio-player-actions">
+            <button id="prepareAudioButton" class="audio-action primary" type="button">تجهيز التلاوة</button>
+            <button id="audioDownloadButton" class="audio-action" type="button" disabled>فتح التحميل</button>
+          </div>
+          <audio id="surahAudio" preload="none"></audio>
+          <div class="audio-progress-row"><span id="audioCurrentTime">٠٠:٠٠</span><input type="range" id="audioSeek" min="0" max="1000" value="0" aria-label="تقدم التلاوة"><span id="audioDuration">٠٠:٠٠</span></div>
+          <div class="audio-control-row">
+            <button id="audioRepeatButton" class="audio-control" type="button" aria-pressed="false">تكرار السورة</button>
+            <button id="audioPlayButton" class="audio-play-button" type="button" disabled aria-label="تشغيل التلاوة"><svg><use href="#i-play"/></svg></button>
+            <label class="audio-setting">الجودة<select id="audioQuality"><option value="original" selected>الأصلية</option><option value="mp3_64">موفرة 64kbps</option></select></label>
+            <label class="audio-setting">السرعة<select id="audioSpeed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+            <label class="audio-setting">إيقاف بعد<select id="audioSleep"><option value="0">إيقاف المؤقت</option><option value="15">١٥ دقيقة</option><option value="30">٣٠ دقيقة</option><option value="45">٤٥ دقيقة</option><option value="60">ساعة</option></select></label>
+          </div>
+          <p class="audio-note" id="audioStatus">الصوت يُبث عند الطلب، ولا يتم تحميله تلقائيًا.</p>
+        </section>
+      </section>
+
+      <!-- ADHKAR -->
+      <section class="screen" id="screen-adhkar" data-screen="adhkar">
+        <div class="page-intro"><span class="eyebrow">ألا بذكر الله تطمئن القلوب</span><p>اجعل لسانك رطبًا بذكر الله</p></div>
+        <div class="adhkar-list" role="list" aria-label="أقسام الأذكار">
+          <button class="adhkar-item active" data-adhkar="morning"><span class="adhkar-symbol"><svg><use href="#i-sun"/></svg></span><span class="adhkar-label"><strong>أذكار الصباح</strong><small>أذكار تبعث النشاط والرضا</small></span><span class="adhkar-chevron"><svg><use href="#i-arrow"/></svg></span></button>
+          <button class="adhkar-item" data-adhkar="evening"><span class="adhkar-symbol"><svg><use href="#i-moon"/></svg></span><span class="adhkar-label"><strong>أذكار المساء</strong><small>للسلام والطمأنينة</small></span><span class="adhkar-chevron"><svg><use href="#i-arrow"/></svg></span></button>
+          <button class="adhkar-item" data-adhkar="sleep"><span class="adhkar-symbol"><svg><use href="#i-bed"/></svg></span><span class="adhkar-label"><strong>أذكار النوم</strong><small>لنوم هادئ وراحة قلب</small></span><span class="adhkar-chevron"><svg><use href="#i-arrow"/></svg></span></button>
+          <button class="adhkar-item" data-adhkar="prayer"><span class="adhkar-symbol"><svg><use href="#i-prayer"/></svg></span><span class="adhkar-label"><strong>بعد الصلاة</strong><small>أذكار دبر كل صلاة</small></span><span class="adhkar-chevron"><svg><use href="#i-arrow"/></svg></span></button>
+        </div>
+        <article class="counter-card">
+          <div class="counter-arch"></div>
+          <span class="counter-title" id="adhkarTitle">سبحان الله</span>
+          <p class="dhikr-text" id="dhikrText">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</p>
+          <small class="dhikr-source" id="dhikrSource">ذكر وارد في السنة النبوية</small>
+          <div class="counter-control">
+            <button class="counter-step" id="decreaseCounter" aria-label="إنقاص العداد"><svg><use href="#i-minus"/></svg></button>
+            <div class="counter-value-wrap"><strong id="counterValue">٠</strong><small id="counterGoal">من ١٠٠</small></div>
+            <button class="counter-step" id="countButton" aria-label="زيادة العداد"><svg><use href="#i-plus"/></svg></button>
+          </div>
+          <button class="reset-counter" id="resetCounter"><svg><use href="#i-refresh"/></svg> إعادة الضبط</button>
+        </article>
+      </section>
+
+      <!-- WORSHIP -->
+      <section class="screen" id="screen-worship" data-screen="worship">
+        <div class="page-intro worship-intro"><span class="eyebrow">ثبات وطمأنينة</span><p>أدوات تعينك على المحافظة على عبادتك</p></div>
+        <button class="muezzin-feature" data-go="muezzins" type="button">
+          <span class="muezzin-feature-icon"><svg><use href="#i-mosque"/></svg></span>
+          <span><small>أصوات الحرمين</small><strong>مكتبة المؤذنين</strong><em>استمع إلى أذانات مكة والمدينة</em></span>
+          <svg class="muezzin-feature-arrow"><use href="#i-arrow"/></svg>
+        </button>
+        <article class="qibla-card" data-action="location-info">
+          <div class="qibla-copy"><span class="gold-chip">اتجاه القبلة</span><strong>استقبل قبلتك</strong><small id="worshipQiblaValue">فعّل الموقع لتحديد الاتجاه بدقة</small></div>
+          <div class="qibla-art"><img src="/assets/kaaba.svg" alt="الكعبة المشرفة"></div>
+          <span class="card-corner"><svg><use href="#i-compass"/></svg></span>
+        </article>
+        <section class="section-block worship-prayer">
+          <div class="section-heading"><div><span class="eyebrow">صلاتك أولويتك</span><h2>مواقيت الصلاة القادمة</h2></div><span class="heading-icon"><svg><use href="#i-clock"/></svg></span></div>
+          <div class="next-prayer-card">
+            <img src="/assets/mosque-night.svg" alt="مسجد" class="prayer-mosque-art">
+            <div class="next-prayer-copy"><small>اضبط موقعك لعرض الصلاة القادمة</small><strong>—:—</strong></div>
+            <div class="prayer-progress"><span></span></div>
+          </div>
+          <div class="mini-prayer-grid"><span>الفجر <b>—:—</b></span><span>الظهر <b>—:—</b></span><span>العصر <b>—:—</b></span><span>المغرب <b>—:—</b></span><span>العشاء <b>—:—</b></span></div>
+        </section>
+        <button class="hijri-card" data-action="calendar-info"><span class="hijri-moon">☾</span><span><small>التاريخ الهجري</small><strong id="hijriDate">جارٍ تحديد التاريخ</strong></span><svg><use href="#i-calendar"/></svg></button>
+        <section class="section-block tadabbur-section">
+          <div class="section-heading"><div><span class="eyebrow">زاد القلب</span><h2>تدبّر اليوم</h2></div><span class="heading-icon"><svg><use href="#i-book"/></svg></span></div>
+          <button class="tadabbur-card" data-action="reflection-info">
+            <img src="/assets/tadabbur-landscape.svg" alt="مشهد طبيعي هادئ عند الشروق">
+            <span><strong>﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾</strong><small>سورة الرعد · ٢٨</small><em>اقرأ وقفة التدبّر ←</em></span>
+          </button>
+        </section>
+      </section>
+
+      <!-- ADHAN & MUEZZINS -->
+      <section class="screen muezzin-screen" id="screen-muezzins" data-screen="muezzins">
+        <button class="reader-back" data-go="worship" type="button"><svg><use href="#i-arrow"/></svg> العودة إلى العبادات</button>
+        <div class="section-heading"><div><span class="eyebrow">أصوات من العالم الإسلامي</span><h2>مكتبة الأذان</h2></div><span class="surah-total" id="adhanTrackCount">جارٍ التحميل</span></div>
+        <p class="muezzin-intro">استمع إلى تسجيلات أذان لمؤذنين ومساجد معروفة، واختر الصوت الذي تفضله للمعاينة. الملفات تُبث من المصدر ولا تُحمّل مع التطبيق.</p>
+
+        <div class="muezzin-tabs" role="tablist" aria-label="أقسام مكتبة الأذان">
+          <button class="muezzin-tab active" data-adhan-tab="library" type="button" role="tab" aria-selected="true">مكتبة الأذان</button>
+          <button class="muezzin-tab" data-adhan-tab="haramain" type="button" role="tab" aria-selected="false">مؤذنو الحرمين</button>
+        </div>
+
+        <section class="adhan-library-pane" id="adhanLibraryPane">
+          <article class="adhan-player-card">
+            <div class="adhan-player-top">
+              <span class="adhan-player-icon"><svg><use href="#i-mosque"/></svg></span>
+              <div><small>التسجيل المحدد</small><strong id="adhanNowTitle">اختر أذانًا للاستماع</strong><em id="adhanNowMeta">مكتبة تسجيلات خارجية</em></div>
+            </div>
+            <audio id="adhanAudio" preload="none"></audio>
+            <div class="audio-progress-row"><span id="adhanCurrentTime">٠٠:٠٠</span><input type="range" id="adhanSeek" min="0" max="1000" value="0" aria-label="تقدم الأذان"><span id="adhanDuration">٠٠:٠٠</span></div>
+            <div class="adhan-player-controls">
+              <button id="adhanPlayButton" class="audio-play-button" type="button" disabled aria-label="تشغيل الأذان"><svg><use href="#i-play"/></svg></button>
+              <label class="audio-setting">مستوى الصوت<input id="adhanVolume" type="range" min="0" max="1" step="0.05" value="1" aria-label="مستوى صوت الأذان"></label>
+              <button id="adhanSetDefaultButton" class="audio-action" type="button" disabled>اعتماد هذا الصوت</button><button id="adhanDownloadButton" class="audio-action" type="button" disabled>فتح ملف الصوت</button>
+            </div>
+            <p class="audio-note" id="adhanPlayerStatus">اختر تسجيلًا من القائمة، ثم اضغط تشغيل.</p>
+          </article>
+          <div class="search-field"><svg><use href="#i-search"/></svg><input id="adhanSearch" type="search" placeholder="ابحث باسم المؤذن أو البلد..." autocomplete="off"></div>
+          <div class="muezzin-filters" role="group" aria-label="تصفية تسجيلات الأذان">
+            <button class="muezzin-filter active" data-adhan-filter="all" type="button">الكل</button>
+            <button class="muezzin-filter" data-adhan-filter="egypt" type="button">مصر</button>
+            <button class="muezzin-filter" data-adhan-filter="haramain" type="button">الحرمين</button>
+            <button class="muezzin-filter" data-adhan-filter="fajr" type="button">الفجر</button>
+          </div>
+          <div class="muezzin-list" id="adhanTrackList"><p class="inline-status">جارٍ تحميل مكتبة الأذان…</p></div>
+          <div class="muezzin-source-note">
+            <p>تُعرض التسجيلات من مستودع خارجي يصف مجموعته بأنها متاحة للتطبيقات الإسلامية. لا تُضمّن ملفات الصوت داخل APK؛ راجع مصدر كل تسجيل وشروطه قبل النشر التجاري.</p>
+            <a href="https://github.com/Kiwifu/adhan-mp3" target="_blank" rel="noopener">مصدر مكتبة الأذان</a>
+          </div>
+        </section>
+
+        <section class="adhan-library-pane" id="haramainPane" hidden>
+          <div class="section-heading"><div><span class="eyebrow">المسجد الحرام والمسجد النبوي</span><h2>مؤذنو الحرمين</h2></div><span class="surah-total">٤٣ اسمًا</span></div>
+          <p class="muezzin-intro">قائمة الأسماء الرسمية المنشورة، وروابط أرشيف التسجيلات المتاحة لكل مؤذن. ليست كل الأسماء لها صفحة فردية في الأرشيف.</p>
+          <div class="muezzin-filters" role="group" aria-label="تصفية المؤذنين">
+            <button class="muezzin-filter active" data-muezzin-place="all" type="button">الكل</button>
+            <button class="muezzin-filter" data-muezzin-place="makkah" type="button">المسجد الحرام</button>
+            <button class="muezzin-filter" data-muezzin-place="madinah" type="button">المسجد النبوي</button>
+          </div>
+          <div class="search-field"><svg><use href="#i-search"/></svg><input id="muezzinSearch" type="search" placeholder="ابحث عن مؤذن..." autocomplete="off"></div>
+          <div class="muezzin-list" id="muezzinList"></div>
+          <div class="muezzin-source-note">
+            <p>الأرشيف يتيح الاستماع عبر موقعه. توافر التسجيلات وجودتها يختلفان من مقطع لآخر، ولا تُنسخ ملفاته إلى التطبيق.</p>
+            <a href="https://prh.gov.sa/ar/component/content/article?Itemid=440&id=226" target="_blank" rel="noopener">قائمة الرئاسة الرسمية</a>
+            <span> · </span>
+            <a href="https://haramain.info/muadhins/" target="_blank" rel="noopener">أرشيف تسجيلات الحرمين</a>
+          </div>
+        </section>
+      </section>
+
+      <!-- MORE -->
+      <section class="screen" id="screen-more" data-screen="more">
+        <div class="more-brand"><span class="more-logo">ي</span><h1>يقين</h1><p>رفيقك في طريق الطاعة</p></div>
+        <div class="settings-list">
+          <button class="settings-row" data-action="notifications"><span class="settings-icon"><svg><use href="#i-clock"/></svg></span><span><strong>التنبيهات والتذكير</strong><small>تذكير بالأذكار ومواقيت الصلاة</small></span><svg class="row-arrow"><use href="#i-arrow"/></svg></button>
+          <button class="settings-row" data-action="about"><span class="settings-icon"><svg><use href="#i-info"/></svg></span><span><strong>عن يقين</strong><small>رسالتنا ورؤيتنا</small></span><svg class="row-arrow"><use href="#i-arrow"/></svg></button>
+          <button class="settings-row" data-action="privacy"><span class="settings-icon"><svg><use href="#i-settings"/></svg></span><span><strong>الخصوصية والإعدادات</strong><small>إعدادات التطبيق وبياناتك</small></span><svg class="row-arrow"><use href="#i-arrow"/></svg></button>
+        </div>
+        <p class="version">يقين · إصدار تجريبي 0.6.0</p>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="التنقل الرئيسي">
+      <button class="nav-item active" data-tab="home"><span class="nav-icon"><svg><use href="#i-home"/></svg></span><span>الرئيسية</span></button>
+      <button class="nav-item" data-tab="quran"><span class="nav-icon"><svg><use href="#i-book"/></svg></span><span>القرآن</span></button>
+      <button class="nav-item" data-tab="adhkar"><span class="nav-icon"><svg><use href="#i-beads"/></svg></span><span>الأذكار</span></button>
+      <button class="nav-item" data-tab="worship"><span class="nav-icon"><svg><use href="#i-mosque"/></svg></span><span>العبادات</span></button>
+      <button class="nav-item" data-tab="more"><span class="nav-icon"><svg><use href="#i-more"/></svg></span><span>المزيد</span></button>
+    </nav>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="إغلاق">×</button>
+      <span class="modal-emblem">۞</span><h2 id="modalTitle">يقين</h2><div id="modalBody" class="modal-body"></div>
+      <button class="modal-confirm" id="modalConfirm">حسنًا</button>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

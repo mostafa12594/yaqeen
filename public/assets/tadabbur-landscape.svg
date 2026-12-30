@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#404532"/><stop offset=".62" stop-color="#94815a"/><stop offset="1" stop-color="#1b261b"/></linearGradient><radialGradient id="light"><stop stop-color="#e6c37e" stop-opacity=".72"/><stop offset="1" stop-color="#e6c37e" stop-opacity="0"/></radialGradient></defs>
+<rect width="320" height="170" fill="url(#sky)"/><ellipse cx="215" cy="93" rx="94" ry="55" fill="url(#light)"/>
+<path d="M0 109q58-27 109 0t102-3 109 3v61H0z" fill="#35432d"/><path d="M0 131q63-18 120 3t113-2 87 1v37H0z" fill="#172418"/>
+<path d="M0 152q70-22 140-2t180-1v21H0z" fill="#0c160f"/>
+<!-- tree -->
+<path d="M72 151q3-31-2-57l8-2q-1 31 6 59z" fill="#171e13"/><g fill="#172316"><circle cx="69" cy="80" r="28"/><circle cx="48" cy="91" r="19"/><circle cx="91" cy="94" r="22"/><circle cx="69" cy="59" r="17"/></g>
+<g fill="#6e7650" opacity=".55"><circle cx="56" cy="79" r="8"/><circle cx="82" cy="66" r="7"/><circle cx="93" cy="97" r="8"/></g>
+<!-- far mosque silhouette -->
+<g fill="#182116"><path d="M226 132v-26l23-15 23 15v26z"/><path d="M243 92q6-21 12 0z"/><path d="M220 132v-23h-7v23m64 0v-23h7v23"/><path d="M238 132v-14q11-18 22 0v14z"/></g>
+<path d="M0 159q80-10 160 0t160-1" fill="none" stroke="#d3b16c" stroke-opacity=".32" stroke-width="1.2"/>
+</svg>

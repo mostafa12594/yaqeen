@@ -1,0 +1,15 @@
+{
+  "name": "يقين",
+  "short_name": "يقين",
+  "description": "رفيقك في القرآن والأذكار والعبادات والتدبر",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090a0b",
+  "theme_color": "#090a0b",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

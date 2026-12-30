@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#27291f"/><stop offset="1" stop-color="#0b0e0b"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f3d78f"/><stop offset="1" stop-color="#bd9145"/></linearGradient></defs>
+<rect x="3" y="3" width="122" height="122" rx="27" fill="url(#g)" stroke="#8f713a" stroke-width="1.5"/>
+<path d="M23 99V54q0-7 6-12L64 17l35 25q6 5 6 12v45" fill="none" stroke="url(#gold)" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M54 37a15 15 0 1 0 22 17 13 13 0 1 1-22-17Z" fill="url(#gold)"/>
+<text x="64" y="88" fill="url(#gold)" font-size="30" font-family="Tahoma,Arial,sans-serif" font-weight="700" text-anchor="middle">يقين</text>
+</svg>
